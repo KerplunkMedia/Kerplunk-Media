@@ -1,2 +1,5 @@
 # Kerplunk-Media
-Kerplunk Media is a Digital First Creative Agency Helping Brands Grow through SEO, Video production , and Performance Marketing.
+
+Kerplunk Media is a digital-first creative agency helping brands grow through SEO, video production, performance marketing and custom AI services.
+
+This repository contains a simple landing page showcasing the agency's AI service offerings. Open `index.html` in a browser to view the site.
